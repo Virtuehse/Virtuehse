@@ -1323,7 +1323,61 @@ THANK YOU PAGE
     justify-content:center;
     white-space:nowrap;
 }
-
+/*====================================================
+HSE RESOURCES SHOP PAGE
+====================================================*/
+.resources-hero{
+    background:#ffffff;
+    padding:180px 0 50px;
+    text-align:center;
+}
+.resources-hero h1{
+    font-size:4.4rem;
+    color:var(--green-dark);
+    line-height:1.05;
+    max-width:900px;
+    margin:20px auto 30px;
+}
+.resources-hero .hero-lead{
+    max-width:780px;
+    margin:0 auto;
+    font-size:1.15rem;
+    line-height:1.9;
+}
+.resource-shop{
+    background:#f7f8f7;
+    padding:50px 0;
+}
+.resource-shop .chapter-header p a{
+    color:var(--green);
+    font-weight:700;
+}
+.product-price{
+    font-size:1.4rem;
+    font-weight:800;
+    color:var(--green);
+    margin-bottom:20px !important;
+}
+.paypal-btn{
+    width:100%;
+    cursor:pointer;
+    border:none;
+    font-family:inherit;
+    font-size:1rem;
+}
+.hse-card .paypal-btn{
+    margin-top:auto;
+}
+@media(max-width:768px){
+    .resources-hero h1{
+        font-size:3rem;
+    }
+}
+@media(max-width:480px){
+    .resources-hero h1{
+        font-size:2.4rem;
+    }
+}
 
 
 
